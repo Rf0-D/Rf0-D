@@ -9,6 +9,14 @@
   <source media="(prefers-color-scheme: light)" srcset="assets/contributions-light.svg" />
   <img src="assets/contributions.svg" width="100%" alt="Calendario animado de las contribuciones de Rf0-D" />
 </picture>
+<a href="https://docs.github.com/en/account-and-profile/reference/profile-contributions-reference">
+  <img
+    src="./assets/contributions-legend.svg"
+    width="100%"
+    alt="How contributions are counted. Less to more activity."
+  />
+</a>
+
 
 ## <img src="assets/icons/folder.svg" width="20" height="20" alt="" /> Featured projects
 
