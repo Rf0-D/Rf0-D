@@ -20,19 +20,9 @@
   <img
     src="assets/contributions.svg"
     width="100%"
-    alt="Animated GitHub contribution calendar"
+    alt="Animated GitHub contribution calendar with months, weekdays and activity legend"
   />
 </picture>
-
-<p align="center">
-  <a href="https://docs.github.com/en/account-and-profile/reference/profile-contributions-reference">
-    <img
-      src="assets/contributions-legend.svg"
-      width="100%"
-      alt="Contribution activity legend"
-    />
-  </a>
-</p>
 
 ## <img src="assets/icons/folder.svg" width="20" height="20" alt="" /> Featured projects
 
